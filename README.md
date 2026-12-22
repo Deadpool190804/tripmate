@@ -109,11 +109,10 @@ Google SignIn
 
 For questions or feedback:
 
-📩 Email: udaychaudhary419@gmail.com
+📩 Email: pranavdalal008@gmail.com
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ⭐ Star the Repository If this repository helps you, give it a star ⭐ and help others discover it!
 
-📌 Follow for more updates: https://github.com/udayyyy-09
 
